@@ -1,0 +1,19 @@
+@import "tailwindcss";
+
+@theme {
+  --color-obsidian: #05060a;
+  --color-graphite: #11141b;
+  --color-ivory: #e8e4dc;
+  --color-ash: #8a8d98;
+  --color-amber: #e8a15b;
+  --color-mint: #a9d9bd;
+  --font-display: "Instrument Serif", Georgia, serif;
+  --font-sans: "Geist", system-ui, sans-serif;
+  --font-mono: "Geist Mono", ui-monospace, monospace;
+}
+
+body {
+  background-color: var(--color-obsidian);
+  color: var(--color-ivory);
+  font-family: var(--font-sans);
+}
